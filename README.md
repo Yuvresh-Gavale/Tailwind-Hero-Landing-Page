@@ -42,7 +42,7 @@ Project/
 
 index.html – Main HTML file - https://github.com/Yuvresh-Gavale/Tailwind-Hero-Landing-Page/blob/main/index.html
 
-input.css – Tailwind CSS input file -
+input.css – Tailwind CSS input file - https://github.com/Yuvresh-Gavale/Tailwind-Hero-Landing-Page/blob/main/input.css
 
 output.css – Generated CSS file - 
 ## 💻 Getting Started
